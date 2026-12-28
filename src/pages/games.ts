@@ -93,7 +93,7 @@ export function mountGames(root: HTMLElement) {
       h('div', null, h('b', null, N(m.bestScore)), h('small', null, L('Rekord', 'Best'))),
       h('div', null, h('b', null, `${m.daily.goals.filter(g => g.done).length}/3`), h('small', null, L('Tagesziele', 'Daily goals')))),
     goal ? h('div', { class: 'pf-goal' }, h('small', null, `${L('Nächste Freischaltung', 'Next unlock')}: ${goal.label}`), h('div', null, h('i', { style: { width: `${Math.min(100, (m.staub / goal.cost) * 100)}%` } }))) : '',
-    h('div', { class: 'pf-cta' }, saved ? L(`Flug fortsetzen · Akt ${saved.act}`, `Continue flight · act ${saved.act}`) : L('Abheben', 'Launch')));
+    h('div', { class: 'pf-cta' }, saved ? L(`Flug fortsetzen · Akt ${saved.act}`, `Continue flight · act ${saved.act}`) : L('Abheben', 'Launch'))));
   // Zwei getrennte Welten: Sternenfall (Jugendstil-Portal) und Arcade (App-Stil) – nie beide gleichzeitig sichtbar
   let tab = 'sf';
   try { tab = localStorage.getItem('primsieb.gamesTab') === 'arcade' ? 'arcade' : 'sf'; } catch { /* privat */ }
